@@ -1,4 +1,3 @@
-<h1>Privacy Policy</h1>
 <p><strong>Last updated:</strong> February 21, 2026</p>
 
 <h2>1. Information We Process</h2>
